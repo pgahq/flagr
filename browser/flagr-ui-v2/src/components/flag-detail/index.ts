@@ -1,0 +1,11 @@
+export { default as FlagHeader } from './FlagHeader.vue';
+export { default as FlagTabs } from './FlagTabs.vue';
+export { default as FlagOverview } from './FlagOverview.vue';
+export { default as FlagMetadataCard } from './FlagMetadataCard.vue';
+export { default as FlagNotesEditor } from './FlagNotesEditor.vue';
+export { default as TagsEditor } from './TagsEditor.vue';
+export { default as VariantsList } from './VariantsList.vue';
+export { default as VariantCard } from './VariantCard.vue';
+export { default as CreateVariantForm } from './CreateVariantForm.vue';
+export { default as UnsavedChangesIndicator } from './UnsavedChangesIndicator.vue';
+export { default as ChangeCommentInput } from './ChangeCommentInput.vue';
